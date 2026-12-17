@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perseus — nice-to-know-of-the-day</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #14110e;
+      --ink: #f4efe6;
+      --muted: #c4b8a8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font: 18px/1.45 "Liberation Sans", "Noto Sans", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px 16px 48px;
+    }
+    main { width: min(960px, 100%); }
+    h1 { font-size: 1.6rem; font-weight: 700; margin: 0 0 8px; }
+    p { margin: 0 0 20px; color: var(--muted); }
+    video {
+      width: 100%;
+      background: #000;
+      border-radius: 8px;
+    }
+    a { color: #f0d7a4; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Perseus — nice-to-know-of-the-day</h1>
+    <p>Eén minuut, Kempisch, voor de standup. Ondertitel staat in beeld.</p>
+    <video controls playsinline preload="metadata" src="perseus-standup.mp4">
+      Je browser speelt deze video niet af.
+    </video>
+    <p style="margin-top: 16px"><a href="README.md">Hoe dit gemaakt is</a></p>
+  </main>
+</body>
+</html>

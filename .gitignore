@@ -1,0 +1,7 @@
+.vercel
+node_modules
+perseus-raw.mp4
+concat.txt
+check-*.png
+shot*-first.png
+shot*-last.png
