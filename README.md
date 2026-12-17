@@ -55,8 +55,10 @@ Left out of this minute, usable next time: the discus at Larissa that kills Acri
 
 ## Deploy
 
-Static site. `index.html` plays the mp4. No build step.
+Live: [https://perseus-standup.vercel.app](https://perseus-standup.vercel.app)
+
+Static site on the Vercel team `geversds-projects`, project `perseus-standup`. `index.html` plays the mp4. No build step.
 
 ```bash
-npx vercel --prod --yes
+npx vercel deploy --prod --yes --scope geversds-projects --project perseus-standup
 ```
