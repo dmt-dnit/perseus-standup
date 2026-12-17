@@ -25,7 +25,8 @@
     }
     main { width: min(960px, 100%); }
     h1 { font-size: 1.6rem; font-weight: 700; margin: 0 0 8px; }
-    p { margin: 0 0 20px; color: var(--muted); }
+    h2 { font-size: 1.15rem; font-weight: 700; margin: 28px 0 8px; }
+    p { margin: 0 0 16px; color: var(--muted); }
     video {
       width: 100%;
       background: #000;
@@ -38,10 +39,20 @@
   <main>
     <h1>Perseus — nice-to-know-of-the-day</h1>
     <p>Eén minuut, Kempisch, voor de standup. Ondertitel staat in beeld.</p>
+
+    <h2>Hij vertelt het zelf</h2>
+    <p>Perseus stapt door één verhaal en spreekt de zaal toe. De rollen worden benoemd. Eén zin over Dimitri uit de Kempen.</p>
+    <video controls playsinline preload="metadata" src="perseus-verteller.mp4">
+      Je browser speelt deze video niet af.
+    </video>
+
+    <h2>Eerste versie</h2>
+    <p>Voice-over over de scènes, zonder dat hij zelf aan het woord is.</p>
     <video controls playsinline preload="metadata" src="perseus-standup.mp4">
       Je browser speelt deze video niet af.
     </video>
-    <p style="margin-top: 16px"><a href="https://github.com/dmt-dnit/perseus-standup/blob/main/README.md">Hoe dit gemaakt is</a></p>
+
+    <p style="margin-top: 16px"><a href="https://github.com/dmt-dnit/perseus-standup/blob/main/README.md" target="_blank" rel="noopener noreferrer">Hoe dit gemaakt is</a></p>
   </main>
 </body>
 </html>

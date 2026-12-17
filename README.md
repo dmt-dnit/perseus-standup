@@ -1,18 +1,40 @@
 # Perseus — nice-to-know-of-the-day
 
-One-minute standup clip for the software team Perseus. Kempisch Dutch voiceover, basic myth plus a few rarer bits. Made 17 December 2026.
+One-minute standup clips for the software team Perseus. Kempisch Dutch, basic myth plus a few rarer bits. Made 17 December 2026.
 
-Play it from [`index.html`](index.html) or open `perseus-standup.mp4` directly. Burned-in subtitles match the narration. `perseus.srt` is the same text with timings.
+Play them from [`index.html`](index.html). Burned-in subtitles match the narration. The storyteller cut is the one to show.
+
+- `perseus-verteller.mp4` — final version. Perseus speaks to the room and walks through one continuous story.
+- `perseus-standup.mp4` — first cut. A narrator over the scenes, third person.
+- `perseus-verteller.srt` and `perseus.srt` — the same lines with timings.
+
+Live: [https://perseus-standup.vercel.app](https://perseus-standup.vercel.app)
 
 ## Prompts
 
-### Initial
+Quoted as sent.
+
+### 1. Initial
 
 > hi I want you to generate a video on Perseus to show on the daliy standup 'nice-to-know-of-the-day' item of a sw dev team named perseus. should contain basic info and some rare info also since we are sure if someone has alredy given the basics before our time in the team. keep in in about a minute and in Kempisch Dutch
 
-### Follow-up
+### 2. Repo and deploy
 
 > thanks, can you add a readme with the prompt I sent initialy, the model and tools used and other useful info. the push it to a fresh repo and deploy on vercel. also add this prompt in readme
+
+### 3. Storyteller variant
+
+> super nice done, thanks. what would also be a nice variant, is in a format where perseus talks directly to the audience, in kempisch, and moves through the scene as a story teller. maybe slip in a funny oneliner about me 'Dimitri', as inhabitant of the kempen. also the link to the github repo is fine, but open in in a new tab
+
+### 4. One fluent story
+
+> nice work. but I want to tweak some things. like stating "ik vertel het zelf', that is obvious given 'I'm Perseus' and the visual, we can leave that sentence. and we need one fluent story, if needed drop a fact. Then 'Zeus kwam als regen', what is 'as regen' and how does that fit in the story we tell. then can we type  Medusa, Pegasus and Andromeda a bit more and correlate/explain their role in the storyline by adding some clear typing words (like mother, lover). Then 'Graien', what is that, don't know that word? and then what is the kibisis for. you may make a final version with this, update the readme with all additional steps/prompts we did and push to github and deploy to vercel
+
+## What changed at each step
+
+1. **First cut** (`perseus-standup.mp4`). Six generated shots, about 10 seconds each, with a Flemish voice reading Kempisch lines over the pictures. Third person. Packed in the rare facts: Graeae, kibisis, coral, Algol, Gorgophone.
+2. **Storyteller variant.** New shots of the same hero walking toward the camera and through each place, mouth moving. New lines, including “Ik vertel het zelf” and the Dimitri one-liner. The GitHub link on the page opens in a new tab (`target="_blank"`). Pictures were generated again. Voice was still laid on afterwards.
+3. **Final narration** (this file’s storyteller table). Same storyteller pictures. Only the voice and the burned-in subtitles were replaced. “Ik vertel het zelf” is gone. The lines are one story: mother, the gold that is Zeus, the monster, the horse, the lover, then a flashback to the sisters, then the bag. Algol and Gorgophone were dropped so the minute could explain the words that were unclear. The star is still in the last shot. It is not named.
 
 ## Model and tools
 
@@ -24,16 +46,36 @@ Play it from [`index.html`](index.html) or open `perseus-standup.mp4` directly. 
 | Voice | [edge-tts](https://github.com/rany2/edge-tts), voice `nl-BE-ArnaudNeural` (Flemish male), rate `-5%` |
 | Edit | ffmpeg from the `imageio-ffmpeg` package (build n9.0.2). Concat without re-encoding, then one encode to burn subtitles and mix the voice |
 | Subtitle font | Liberation Sans Bold |
+| Hosting | Vercel project `perseus-standup` on team `geversds-projects`. GitHub repo `dmt-dnit/perseus-standup` |
 
-There is no Kempen dialect voice in that TTS list. The wording is Kempisch / Brabantian. The speaker is Flemish reading those lines.
+There is no Kempen dialect voice in that TTS list. The wording is Kempisch / Brabantian. The speaker is Flemish reading those lines. His mouth moves in the storyteller shots. The words do not lock to the lips.
 
-## The clip
+## Final storyteller cut
 
-- File: `perseus-standup.mp4`
+- File: `perseus-verteller.mp4`
 - Length: 60.3 seconds
 - Picture: 1280×720, 24 fps, H.264
 - Sound: AAC, 48 kHz stereo
-- Six shots, about 10 seconds each, same hero across shots (one reference portrait, then each scene)
+
+| Time | Picture | Line |
+| --- | --- | --- |
+| 0:00 | He walks toward the camera on the cliff | Ik ben Perseus, zeun van Zeus. Dimitri uit de Kempen pusht meer commits dan ik zeemonsters versla. Het begon bij mijn moeder. |
+| 0:10 | He walks forward through the tower. Danaë stands by the golden rain | Mijn moeder Danaë zat in nen toren. Zeus regende als goud naar binnen. Uit dat goud ben ik geboren. |
+| 0:20 | He walks up to the shield. Medusa is only in the reflection | Later kwam het monster Medusa. Ik keek in een schild, nie in heur ogen. Uit heur bloed sprong het peerd Pegasus. |
+| 0:30 | He walks toward Andromeda, chained on the cliff | Met dat hoofd redde ik Andromeda, mijn lief, van een zeedraak. Zij werd mijn vrouw. |
+| 0:40 | He walks forward holding the one shared eye. Three old sisters sit behind him | Eerder hadden drie oude zussen, de Graien, samen één oog. Ik stal het. Zo geraakte ik bij Medusa. |
+| 0:50 | He rises by the leather bag. Coral spreads under it | De kibisis is de zak voor Medusa heur hoofd. Zonder die zak versteen ge. Waar de zak lag, werd zeewier koraal. |
+
+How the unclear words are used:
+
+- **Regen van goud.** Not weather. Danaë is his mother, locked in the tower. Zeus does not walk in as a man. He comes in as gold raining down, and Perseus is born from that.
+- **Medusa** is the monster whose head he has to take. He watches her in the shield, not in her eyes.
+- **Pegasus** is the horse that springs from her blood.
+- **Andromeda** is his beloved. He saves her from the sea monster with that head, and she becomes his wife.
+- **Graien** is the name of three old sisters who had one eye between them. He steals it, and that is how he gets to Medusa. The minute says this after Andromeda, and the word “eerder” marks it as a step that happened before.
+- **Kibisis** is the bag made to carry Medusa’s head so the head cannot turn the carrier to stone. Seaweed under the bag hardened into coral.
+
+## First cut, for the record
 
 | Time | Picture | Line |
 | --- | --- | --- |
@@ -46,18 +88,14 @@ There is no Kempen dialect voice in that TTS list. The wording is Kempisch / Bra
 
 ## If someone pushes back on a fact
 
-- The Graeae (Graiai) shared one eye and one tooth. Perseus took the eye so they would say where the nymphs were. The nymphs held the helm of invisibility, the winged sandals, and the kibisis (the bag for the head). The minute compresses that: it says he then received the helm, wings, and kibisis, and skips the nymphs.
-- Coral: Ovid, *Metamorphoses* 4. Seaweed hardened where Medusa's head was laid.
-- Algol is Beta Persei, the star in Medusa's head. It is an eclipsing binary, so it really dims. The name is from Arabic *ra's al-ghul*, the demon's head.
-- Gorgophone, daughter of Perseus: Pausanias 2.21.7 calls her the first widow to marry again.
+- The sisters are the Graeae (Graiai). They shared one eye and one tooth. Perseus took the eye so they would say where the nymphs were. The nymphs held the helm of invisibility, the winged sandals, and the kibisis. The final minute names the sisters and the bag, and skips the tooth, the helm, the sandals, and the nymphs.
+- Coral: Ovid, *Metamorphoses* 4. Seaweed hardened where Medusa’s head was laid. The minute puts the bag on that seaweed.
+- Algol is Beta Persei, the star in Medusa’s head. It is an eclipsing binary, so it really dims. The name is from Arabic *ra’s al-ghul*, the demon’s head. It is in the last shot of the storyteller cut and is not mentioned.
+- Gorgophone, daughter of Perseus: Pausanias 2.21.7 calls her the first widow to marry again. Only the first cut says this.
 
-Left out of this minute, usable next time: the discus at Larissa that kills Acrisius anyway, the founding of Mycenae (the *mykes*, the cap of his scabbard), and Perseus as great-grandfather of Heracles through Electryon and Alcmene.
+Still unused, if a later standup wants them: the discus at Larissa that kills Acrisius anyway, the founding of Mycenae (the *mykes*, the cap of his scabbard), and Perseus as great-grandfather of Heracles through Electryon and Alcmene.
 
 ## Deploy
-
-Live: [https://perseus-standup.vercel.app](https://perseus-standup.vercel.app)
-
-Static site on the Vercel team `geversds-projects`, project `perseus-standup`. `index.html` plays the mp4. No build step.
 
 ```bash
 npx vercel deploy --prod --yes --scope geversds-projects --project perseus-standup
