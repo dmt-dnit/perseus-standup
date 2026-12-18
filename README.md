@@ -30,11 +30,16 @@ Quoted as sent.
 
 > nice work. but I want to tweak some things. like stating "ik vertel het zelf', that is obvious given 'I'm Perseus' and the visual, we can leave that sentence. and we need one fluent story, if needed drop a fact. Then 'Zeus kwam als regen', what is 'as regen' and how does that fit in the story we tell. then can we type  Medusa, Pegasus and Andromeda a bit more and correlate/explain their role in the storyline by adding some clear typing words (like mother, lover). Then 'Graien', what is that, don't know that word? and then what is the kibisis for. you may make a final version with this, update the readme with all additional steps/prompts we did and push to github and deploy to vercel
 
+### 5. Dimitri at the end
+
+> super nice, thanks. thinking about one final tweak, to place the 'Dimitri' metion at the end instead of 'from-the-start-into-your-face', so in ends with 'and if you already find this impressive, look at Dimitri's commit history and see what epic truly means'
+
 ## What changed at each step
 
 1. **First cut** (`perseus-standup.mp4`). Six generated shots, about 10 seconds each, with a Flemish voice reading Kempisch lines over the pictures. Third person. Packed in the rare facts: Graeae, kibisis, coral, Algol, Gorgophone.
 2. **Storyteller variant.** New shots of the same hero walking toward the camera and through each place, mouth moving. New lines, including “Ik vertel het zelf” and the Dimitri one-liner. The GitHub link on the page opens in a new tab (`target="_blank"`). Pictures were generated again. Voice was still laid on afterwards.
-3. **Final narration** (this file’s storyteller table). Same storyteller pictures. Only the voice and the burned-in subtitles were replaced. “Ik vertel het zelf” is gone. The lines are one story: mother, the gold that is Zeus, the monster, the horse, the lover, then a flashback to the sisters, then the bag. Algol and Gorgophone were dropped so the minute could explain the words that were unclear. The star is still in the last shot. It is not named.
+3. **Fluent narration.** Same storyteller pictures. Only the voice and the burned-in subtitles were replaced. “Ik vertel het zelf” is gone. The lines are one story: mother, the gold that is Zeus, the monster, the horse, the lover, then a flashback to the sisters, then the bag. Algol and Gorgophone were dropped so the minute could explain the words that were unclear. The star is still in the last shot. It is not named. Dimitri was still in the opening at this step.
+4. **Dimitri at the end** (this file’s storyteller table). Same pictures again. The opening is only who he is, and that it started with his mother. The last shot keeps one line on the kibisis, then closes on Dimitri. “Commit history” plus the bag line plus the stone warning did not fit in ten seconds, so the closer says “commits”, and two spoken sentences are gone: turning to stone, and seaweed becoming coral. Coral is still in the picture. “Uit de Kempen” is no longer spoken.
 
 ## Model and tools
 
@@ -59,12 +64,12 @@ There is no Kempen dialect voice in that TTS list. The wording is Kempisch / Bra
 
 | Time | Picture | Line |
 | --- | --- | --- |
-| 0:00 | He walks toward the camera on the cliff | Ik ben Perseus, zeun van Zeus. Dimitri uit de Kempen pusht meer commits dan ik zeemonsters versla. Het begon bij mijn moeder. |
+| 0:00 | He walks toward the camera on the cliff | Ik ben Perseus, zeun van Zeus. Het begon bij mijn moeder. |
 | 0:10 | He walks forward through the tower. Danaë stands by the golden rain | Mijn moeder Danaë zat in nen toren. Zeus regende als goud naar binnen. Uit dat goud ben ik geboren. |
 | 0:20 | He walks up to the shield. Medusa is only in the reflection | Later kwam het monster Medusa. Ik keek in een schild, nie in heur ogen. Uit heur bloed sprong het peerd Pegasus. |
 | 0:30 | He walks toward Andromeda, chained on the cliff | Met dat hoofd redde ik Andromeda, mijn lief, van een zeedraak. Zij werd mijn vrouw. |
 | 0:40 | He walks forward holding the one shared eye. Three old sisters sit behind him | Eerder hadden drie oude zussen, de Graien, samen één oog. Ik stal het. Zo geraakte ik bij Medusa. |
-| 0:50 | He rises by the leather bag. Coral spreads under it | De kibisis is de zak voor Medusa heur hoofd. Zonder die zak versteen ge. Waar de zak lag, werd zeewier koraal. |
+| 0:50 | He rises by the leather bag. Coral spreads under it | De kibisis is de zak voor Medusa heur hoofd. Als ge da al straf vindt, kijk naar Dimitri zijn commits en zie wat episch echt betekent. |
 
 How the unclear words are used:
 
@@ -73,7 +78,7 @@ How the unclear words are used:
 - **Pegasus** is the horse that springs from her blood.
 - **Andromeda** is his beloved. He saves her from the sea monster with that head, and she becomes his wife.
 - **Graien** is the name of three old sisters who had one eye between them. He steals it, and that is how he gets to Medusa. The minute says this after Andromeda, and the word “eerder” marks it as a step that happened before.
-- **Kibisis** is the bag made to carry Medusa’s head so the head cannot turn the carrier to stone. Seaweed under the bag hardened into coral.
+- **Kibisis** is the bag made to carry Medusa’s head so the head cannot turn the carrier to stone. The minute now says it is the bag for her head, then goes to Dimitri. It no longer says the stone warning out loud, and it no longer says that seaweed under the bag hardened into coral. Coral is still in the last shot.
 
 ## First cut, for the record
 

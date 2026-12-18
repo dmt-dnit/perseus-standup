@@ -1,68 +1,64 @@
 1
-00:00:00,100 --> 00:00:02,500
+00:00:00,100 --> 00:00:03,004
 Ik ben Perseus, zeun van Zeus.
 
 2
-00:00:02,500 --> 00:00:07,860
-Dimitri uit de Kempen pusht meer commits dan ik zeemonsters versla.
-
-3
-00:00:07,860 --> 00:00:09,940
+00:00:03,004 --> 00:00:05,520
 Het begon bij mijn moeder.
 
-4
+3
 00:00:10,140 --> 00:00:13,337
 Mijn moeder Danaë zat in nen toren.
 
-5
+4
 00:00:13,337 --> 00:00:16,442
 Zeus regende als goud naar binnen.
 
-6
+5
 00:00:16,442 --> 00:00:19,000
 Uit dat goud ben ik geboren.
 
-7
+6
 00:00:20,180 --> 00:00:22,733
 Later kwam het monster Medusa.
 
-8
+7
 00:00:22,733 --> 00:00:26,136
 Ik keek in een schild, nie in heur ogen.
 
-9
+8
 00:00:26,136 --> 00:00:29,540
 Uit heur bloed sprong het peerd Pegasus.
 
-10
+9
 00:00:30,220 --> 00:00:35,377
 Met dat hoofd redde ik Andromeda, mijn lief, van een zeedraak.
 
-11
+10
 00:00:35,377 --> 00:00:37,040
 Zij werd mijn vrouw.
 
-12
+11
 00:00:40,260 --> 00:00:45,528
 Eerder hadden drie oude zussen, de Graien, samen één oog.
 
-13
+12
 00:00:45,528 --> 00:00:46,637
 Ik stal het.
 
-14
+13
 00:00:46,637 --> 00:00:49,040
 Zo geraakte ik bij Medusa.
 
-15
-00:00:50,300 --> 00:00:54,113
+14
+00:00:50,300 --> 00:00:53,557
 De kibisis is de zak voor Medusa heur hoofd.
 
-16
-00:00:54,113 --> 00:00:56,453
-Zonder die zak versteen ge.
+15
+00:00:53,557 --> 00:00:57,702
+Als ge da al straf vindt, kijk naar Dimitri zijn commits
 
-17
-00:00:56,453 --> 00:00:59,660
-Waar de zak lag, werd zeewier koraal.
+16
+00:00:57,702 --> 00:01:00,070
+en zie wat episch echt betekent.
 
