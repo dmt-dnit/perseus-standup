@@ -2,7 +2,7 @@
 
 One-minute standup clips for the software team Perseus. Kempisch Dutch, basic myth plus a few rarer bits. Made 17 December 2026.
 
-Play them from [`index.html`](index.html). Burned-in subtitles match the narration. The storyteller cut is the one to show.
+Play them from [`index.html`](index.html). Burned-in subtitles match the narration. The storyteller cut is the one to show. The page itself shows one line, “Wat als ... Perseus een Kempenaar was”. The README link sits at the top and opens in a new tab. `ai-stamp.svg` is the round stamp that credits Grok.
 
 - `perseus-verteller.mp4` — final version. Perseus speaks to the room and walks through one continuous story.
 - `perseus-standup.mp4` — first cut. A narrator over the scenes, third person.
@@ -34,12 +34,17 @@ Quoted as sent.
 
 > super nice, thanks. thinking about one final tweak, to place the 'Dimitri' metion at the end instead of 'from-the-start-into-your-face', so in ends with 'and if you already find this impressive, look at Dimitri's commit history and see what epic truly means'
 
+### 6. Page line and stamp
+
+> nice, now let's just tweak the UI and text a bit: drop all text and place 'Wat als ... Perseus een Kempenaar was'. also place the link to the readme somewhere in the top so it's visible at once. and add a AI stamp like image to highlight your credits to this. remember to update the readme as earlier and immdiately push and deploy
+
 ## What changed at each step
 
 1. **First cut** (`perseus-standup.mp4`). Six generated shots, about 10 seconds each, with a Flemish voice reading Kempisch lines over the pictures. Third person. Packed in the rare facts: Graeae, kibisis, coral, Algol, Gorgophone.
 2. **Storyteller variant.** New shots of the same hero walking toward the camera and through each place, mouth moving. New lines, including “Ik vertel het zelf” and the Dimitri one-liner. The GitHub link on the page opens in a new tab (`target="_blank"`). Pictures were generated again. Voice was still laid on afterwards.
 3. **Fluent narration.** Same storyteller pictures. Only the voice and the burned-in subtitles were replaced. “Ik vertel het zelf” is gone. The lines are one story: mother, the gold that is Zeus, the monster, the horse, the lover, then a flashback to the sisters, then the bag. Algol and Gorgophone were dropped so the minute could explain the words that were unclear. The star is still in the last shot. It is not named. Dimitri was still in the opening at this step.
 4. **Dimitri at the end** (this file’s storyteller table). Same pictures again. The opening is only who he is, and that it started with his mother. The last shot keeps one line on the kibisis, then closes on Dimitri. “Commit history” plus the bag line plus the stone warning did not fit in ten seconds, so the closer says “commits”, and two spoken sentences are gone: turning to stone, and seaweed becoming coral. Coral is still in the picture. “Uit de Kempen” is no longer spoken.
+5. **Page.** Visible copy is only “Wat als ... Perseus een Kempenaar was”. Section headings are gone. Both films stay, storyteller first. The README link is the first thing on the page and still opens in a new tab. A red stamp, `ai-stamp.svg`, reads “Gemaakt door Grok” with “AI” under the name. The stamp is drawn as SVG so the words stay exact.
 
 ## Model and tools
 
